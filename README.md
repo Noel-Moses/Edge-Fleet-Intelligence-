@@ -11,30 +11,30 @@ The system utilizes the AI41 2020 open source Predictive Maintenance dataset to 
 Maintenance and operational decision-making
 
 KEY FEATURES
-*Telemetry Management: Loads and process machine sensor readings
+Telemetry Management: Loads and process machine sensor readings
 from CSV files
 
-*Data Validation: Validates telemetry readings and handles invalid records
+Data Validation: Validates telemetry readings and handles invalid records
 using custom exceptions
 
-*Anomaly Detection: Identifies unusual machine operating conditions using
+Anomaly Detection: Identifies unusual machine operating conditions using
 configurable thresholds.
 
-*Failure Prediction: Assigns machine failure risk scores and classifies risk levels
+Failure Prediction: Assigns machine failure risk scores and classifies risk levels
 as named LOW, MEDIUM, OR HIGH.
 
-*Alert Management: Generates alerts for elevated failure risks and saved them to a text file
+Alert Management: Generates alerts for elevated failure risks and saved them to a text file
 
-*Interactive Terminal Interface: Provides access to analysis results, telemetry records, anomalies
+Interactive Terminal Interface: Provides access to analysis results, telemetry records, anomalies
 , predictions, as well as alerts.
 
 TECHNOLOGIES USED
-*Python
-*Object-Oriented Programming
-*CSV data processing
-*Rich (terminal Interface)
-*Exception handling
-*Git and GitHub
+Python
+Object-Oriented Programming
+CSV data processing
+Rich (terminal Interface)
+Exception handling
+Git and GitHub
 
 
 PROJECT STRUCTURE
